@@ -45,6 +45,9 @@ a {
 #about a:hover, #contact a:hover, #p_footer a:hover {
   color: rgb(0, 0, 0);
   transition: 0.15s ease-in-out;
+}
+
+#about a:hover, #p_footer a:hover {
   text-decoration: underline;
 }
 
@@ -270,6 +273,32 @@ button:focus-visible {
   width: 100%;
   height: 100%;
   border: 0;
+}
+
+.drive_player_placeholder {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 1rem;
+  border: 0;
+  border-radius: 0;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url('assets/bass_stock.jpg') center / cover no-repeat;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+}
+
+.drive_player_placeholder:hover {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+    url('assets/bass_stock.jpg') center / cover no-repeat;
+}
+
+.drive_player_placeholder:focus-visible {
+  outline: 5px solid #a2b8da;
+  outline-offset: -5px;
 }
 
 /*

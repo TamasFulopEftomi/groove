@@ -2,7 +2,7 @@
 <html lang="hu">
 
 <head>
-  <title data-i18n="title">Tamas Fulop &middot Bassist</title>
+  <title data-i18n="title">Tamas Fulop Bassist</title>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta property="og:type" content="website">
@@ -31,13 +31,13 @@
       <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
         <div class="navbar-nav" id="nav_link_background">
           <div class="nav-link">
-            <button id="lang_HU"><img src="assets/HU_flag.png" alt="HU Flag"></button>
-            <button id="lang_EN"><img src="assets/UK_flag.png" alt="UK Flag"></button>
+            <button id="lang_HU" aria-label="Hungarian"><img src="assets/HU_flag.png" alt="HU Flag"></button>
+            <button id="lang_EN" aria-label="English"><img src="assets/UK_flag.png" alt="UK Flag"></button>
           </div>
           <a class="nav-link" href="#" data-i18n="home">Home</a>
           <a class="nav-link" href="#about" data-i18n="about.title">About Me</a>
           <a class="nav-link" href="#portfolio" data-i18n="portfolio.title">Portfolio</a>
-          <a class="nav-link" href="#contact" data-i18n="contact.title">Contacts</a>
+          <a class="nav-link" href="#contact" data-i18n="contact.title">Contact</a>
         </div>
       </div>
     </div>
@@ -59,7 +59,13 @@
       <h2 data-i18n="about.title">About Me</h2>
       <div class="row justify-content-md-center">
         <div class="col-lg-10 col-xl-8">
-          <p class="justify" data-i18n="about.text01"></p>
+          <p class="justify">
+            <span data-i18n="about.text01.beforeBand">I started playing drums in 2015 and continued until 2020. In 2018, we formed</span>
+            <strong data-i18n="about.text01.bandName">Moonshiners</strong>
+            <span data-i18n="about.text01.afterBand">, a band that mainly played rock and blues covers. Through regular rehearsals, I developed my sense of rhythm and timing and gained valuable experience playing in a band. I started playing bass guitar in 2024, building on the foundation I had developed as a drummer.</span>
+            <br><br>
+            <span data-i18n="about.text01.repertoireIntro">Selections from our band’s repertoire:</span>
+          </p>
         </div>
       </div>
       <div class="row justify-content-center">
@@ -68,27 +74,43 @@
 
             <div class="col-md-6">
               <figure class="about_media about_blurb">
-                <img src="assets/Moonshiners01.jpg" alt="Moonshiners" />
+                <img src="assets/Moonshiners01.webp" 
+                  loading="lazy"
+                  decoding="async"
+                  alt="Moonshiners" />
                 <div class="drive_player">
-                  <iframe 
-                    src="https://drive.google.com/file/d/1M-uSn2v9b6zDf_UE80XhA-InEV4wtdm3/preview"
-                    title="Hobo Blues Band - Tobacco Road">
-                  </iframe>
+                  <button
+                    class="drive_player_placeholder"
+                    type="button"
+                    data-video-src="https://drive.google.com/file/d/1M-uSn2v9b6zDf_UE80XhA-InEV4wtdm3/preview"
+                    data-video-title="Hobo Blues Band - Tobacco Road"
+                    data-i18n="media.openPlayerButton">Tap or click here to open the player.</button>
                 </div>
-                <figcaption data-i18n="about.figcaption01"></figcaption>
+                <figcaption>
+                  <span data-i18n="about.figcaption01.title">Hobo Blues Band - Tobacco Road</span>
+                  <small data-i18n="about.figcaption01.meta">(Cover - rehearsal demo)</small>
+                </figcaption>
               </figure>
             </div>
 
             <div class="col-md-6">
               <figure class="about_media about_blurb">
-                <img src="assets/Moonshiners02.jpg" alt="Moonshiners" />
+                <img src="assets/Moonshiners02.webp" 
+                  loading="lazy"
+                  decoding="async"
+                  alt="Moonshiners" />
                 <div class="drive_player">
-                  <iframe 
-                    src="https://drive.google.com/file/d/1gvZ-KrxZAKbYOXwV2YL4sqJB1h0yBG1-/preview"
-                    title="P. Box - A zöld a bíbor és a fekete">
-                  </iframe>
+                  <button
+                    class="drive_player_placeholder"
+                    type="button"
+                    data-video-src="https://drive.google.com/file/d/1gvZ-KrxZAKbYOXwV2YL4sqJB1h0yBG1-/preview"
+                    data-video-title="P. Box - A zöld a bíbor és a fekete"
+                    data-i18n="media.openPlayerButton">Tap or click here to open the player.</button>
                 </div>
-                <figcaption data-i18n="about.figcaption02"></figcaption>
+                <figcaption>
+                  <span data-i18n="about.figcaption02.title">P.Box - A zöld a bíbor és a fekete</span>
+                  <small data-i18n="about.figcaption02.meta">(Cover - rehearsal demo)</small>
+                </figcaption>
               </figure>
             </div>
 
@@ -97,7 +119,16 @@
       </div>
       <div class="row justify-content-md-center">
         <div class="col-lg-10 col-xl-8">
-          <p class="justify" data-i18n="about.text02"></p>
+          <p class="justify">
+            <span data-i18n="about.text02.prefix">More</span>
+            <a href="https://soundcloud.com/moonshinershungary" target="_blank" rel="noopener noreferrer"
+              data-i18n-title="about.text02.tooltip">
+              <span data-i18n="about.text02.link">demo recordings</span>
+            </a>
+            <span data-i18n="about.text02.beforeBand"> from the repertoire of the now-disbanded</span>
+            <strong data-i18n="about.text02.bandName">Moonshiners</strong>
+            <span data-i18n="about.text02.suffix"> band.</span>
+          </p>
         </div>
       </div>
     </section>
@@ -111,7 +142,11 @@
       <h2 data-i18n="portfolio.title">Portfolio</h2>
       <div class="row justify-content-center">
         <div class="col-lg-10 col-xl-8">
-          <div class="justify" data-i18n="portfolio.text"></div>
+          <div class="justify">
+            <span data-i18n="portfolio.text.paragraph01">I started learning bass guitar on my own, and I've been working on improving my playing ever since. I'm especially drawn to groovy, danceable songs where the bass plays an important role in driving the rhythm. I enjoy learning songs with interesting bass lines that fit naturally into the music and are fun to play.</span>
+            <br><br>
+            <span data-i18n="portfolio.text.paragraph02">Through my portfolio, I want to show the kind of music I enjoy playing and how I'm developing as a bassist. In the long run, my goal is to play bass in a band with a similar musical style.</span>
+          </div>
         </div>
       </div>
       <div class="row justify-content-center">
@@ -120,35 +155,50 @@
 
             <figure class="portfolio_item">
               <div class="drive_player">
-                <iframe 
-                  src="https://drive.google.com/file/d/1yosYcc_8gBNwtiVlIHEdX8xUNhriWEBB/preview"
-                  title="Queen - Crazy Little Thing Called Love">
-                </iframe>
+                <button
+                  class="drive_player_placeholder"
+                  type="button"
+                  data-video-src="https://drive.google.com/file/d/1yosYcc_8gBNwtiVlIHEdX8xUNhriWEBB/preview"
+                  data-video-title="Queen - Crazy Little Thing Called Love"
+                  data-i18n="media.openPlayerButton">Tap or click here to open the player.</button>
               </div>
-              <figcaption data-i18n="portfolio.figcaption01"></figcaption>
-              <div class="justify" data-i18n="portfolio.description01"></div>
+              <figcaption>
+                <span data-i18n="portfolio.figcaption01.title">Queen - Crazy Little Thing Called Love</span>
+                <small data-i18n="portfolio.figcaption01.meta">(Bass Cover by eftomi)</small>
+              </figcaption>
+              <div class="justify" data-i18n="portfolio.description01">To me, this song captures the lighthearted spirit and energy of rock and roll. I love the playful bass line and the way the rhythm keeps the music moving. It's a joy to play because it requires both precision and a relaxed feel.</div>
             </figure>
 
             <figure class="portfolio_item">
               <div class="drive_player">
-                <iframe 
-                  src="https://drive.google.com/file/d/1T9BivKjyQxkOYUmVXWcm6fIjUTMWL-Mp/preview"
-                  title="James Brown - I Got You (I Feel Good)">
-                </iframe>
+                <button
+                  class="drive_player_placeholder"
+                  type="button"
+                  data-video-src="https://drive.google.com/file/d/1T9BivKjyQxkOYUmVXWcm6fIjUTMWL-Mp/preview"
+                  data-video-title="James Brown - I Got You (I Feel Good)"
+                  data-i18n="media.openPlayerButton">Tap or click here to open the player.</button>
               </div>
-              <figcaption data-i18n="portfolio.figcaption02"></figcaption>
-              <div class="justify" data-i18n="portfolio.description02"></div>
+              <figcaption>
+                <span data-i18n="portfolio.figcaption02.title">James Brown - I Got You (I Feel Good)</span>
+                <small data-i18n="portfolio.figcaption02.meta">(Bass Cover by eftomi)</small>
+              </figcaption>
+              <div class="justify" data-i18n="portfolio.description02">What I love most about this song is its funky pulse and the rhythmic role of the bass. I enjoy how seemingly simple patterns come together to create a great groove. When playing it, I focus on keeping the rhythm tight while bringing out the energy that makes this song so special.</div>
             </figure>
 
             <figure class="portfolio_item">
               <div class="drive_player">
-                <iframe 
-                  src="https://drive.google.com/file/d/1JWLxopwK-FDF3NOYlsNozjrEuRpEq2rl/preview"
-                  title="Chuck Berry - Johnny B. Goode">
-                </iframe>
+                <button
+                  class="drive_player_placeholder"
+                  type="button"
+                  data-video-src="https://drive.google.com/file/d/1JWLxopwK-FDF3NOYlsNozjrEuRpEq2rl/preview"
+                  data-video-title="Chuck Berry - Johnny B. Goode"
+                  data-i18n="media.openPlayerButton">Tap or click here to open the player.</button>
               </div>
-              <figcaption data-i18n="portfolio.figcaption03"></figcaption>
-              <div class="justify" data-i18n="portfolio.description03"></div>
+              <figcaption>
+                <span data-i18n="portfolio.figcaption03.title">Chuck Berry - Johnny B. Goode</span>
+                <small data-i18n="portfolio.figcaption03.meta">(Bass Cover by eftomi)</small>
+              </figcaption>
+              <div class="justify" data-i18n="portfolio.description03">This is pure, energetic rock and roll that's simply fun to play. The constantly moving bass line and driving tempo keep me fully engaged throughout the song. What I enjoy most is its infectious energy and the sheer joy of playing it.</div>
             </figure>
 
             <!-- figure>
@@ -175,19 +225,76 @@
     </div>
 
     <section class="container-fluid" id="contact">
-      <h2 data-i18n="contact.title">Contacts</h2>
+      <h2 data-i18n="contact.title">Contact</h2>
       <div class="row justify-content-center">
         <div class="col-auto">
-          <p id="p_contact" data-i18n="contact.text">Contact</p>
+          <p id="p_contact">
+            <span data-i18n="contact.text.instagram.prefix">On my</span>
+            <a href="https://www.instagram.com/groove.eftomi/" target="_blank" rel="noopener noreferrer"
+              data-i18n-title="contact.tooltip.instagram">
+              <strong data-i18n="contact.text.instagram.link">Instagram</strong>
+            </a><span data-i18n="contact.text.instagram.suffix"> profile you can find moments related to music-making and bass guitar playing.</span><br>
+            <span data-i18n="contact.text.grooves.prefix">You can also listen to my</span>
+            <a href="https://drive.google.com/drive/folders/19AangPBHKoTR8I_yp-X-43rn-xVZgSzs?usp=sharing" target="_blank" rel="noopener noreferrer"
+              data-i18n-title="contact.tooltip.storage">
+              <strong data-i18n="contact.text.grooves.link">bass grooves</strong>
+            </a><span data-i18n="contact.text.grooves.suffix">.</span><br><br>
+            <span data-i18n="contact.text.email.label">Email:</span>
+            <a href="mailto:groove.eftomi@gmail.com" target="_blank" rel="noopener noreferrer"
+              data-i18n="contact.text.email.link" data-i18n-title="contact.tooltip.email">groove (dot) eftomi (at) gmail (dot) com</a><br>
+            <span data-i18n="contact.text.phone.label">Phone:</span>
+            <a href="tel:+36302512561" target="_blank" rel="noopener noreferrer"
+              data-i18n="contact.text.phone.link" data-i18n-title="contact.tooltip.mobile">+36 30 251 twentyfive sixtyone</a>
+          </p>
         </div>
         <div>
           <ul id="icons">
-            <li data-i18n="contact.instagram"></li>
-            <!-- li data-i18n="contact.facebook"></li -->
-            <li data-i18n="contact.storage"></li>
-            <!-- li data-i18n="contact.youtube"></li -->
-            <li data-i18n="contact.email"></li>
-            <li data-i18n="contact.mobile"></li>
+            <li>
+              <a href="https://www.instagram.com/groove.eftomi/" target="_blank" rel="noopener noreferrer"
+                data-i18n-title="contact.tooltip.instagram">
+                <i class="fab fa-2x fa-instagram trans" aria-hidden="true"></i>
+                <span class="visually-hidden" data-i18n="contact.label.instagram">Instagram</span>
+              </a>
+            </li>
+            <!--
+            <li>
+              <a href="https://www.facebook.com/profile.php?id=61595877148279/" target="_blank" rel="noopener noreferrer"
+                data-i18n-title="contact.tooltip.facebook">
+                <i class="fab fa-2x fa-facebook-f trans" aria-hidden="true"></i>
+                <span class="visually-hidden" data-i18n="contact.label.facebook">Facebook</span>
+              </a>
+            </li>
+            -->
+            <li>
+              <a href="https://drive.google.com/drive/folders/19AangPBHKoTR8I_yp-X-43rn-xVZgSzs?usp=sharing" target="_blank" rel="noopener noreferrer"
+                data-i18n-title="contact.tooltip.storage">
+                <i class="fas fa-2x fa-guitar trans" aria-hidden="true"></i>
+                <span class="visually-hidden" data-i18n="contact.label.storage">Bass grooves</span>
+              </a>
+            </li>
+            <!--
+            <li>
+              <a href="https://www.youtube.com/@groove.eftomi" target="_blank" rel="noopener noreferrer"
+                data-i18n-title="contact.tooltip.youtube">
+                <i class="fab fa-2x fa-youtube trans" aria-hidden="true"></i>
+                <span class="visually-hidden" data-i18n="contact.label.youtube">YouTube</span>
+              </a>
+            </li>
+            -->
+            <li>
+              <a href="mailto:groove.eftomi@gmail.com" target="_blank" rel="noopener noreferrer"
+                data-i18n-title="contact.tooltip.email">
+                <i class="fas fa-2x fa-envelope trans" aria-hidden="true"></i>
+                <span class="visually-hidden" data-i18n="contact.label.email">Email</span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:+36302512561" target="_blank" rel="noopener noreferrer"
+                data-i18n-title="contact.tooltip.mobile">
+                <i class="fas fa-2x fa-phone trans" aria-hidden="true"></i>
+                <span class="visually-hidden" data-i18n="contact.label.mobile">Phone</span>
+              </a>
+            </li>
           </ul>
         </div>
       </div>
@@ -197,7 +304,15 @@
 
   <footer>
     <div id="footer_wrapper">
-      <p id="p_footer" data-i18n="footer"></p>
+      <p id="p_footer">
+        <small>
+          <span data-i18n="footer.copyright">©2026</span>
+          <i class="far fa-eye" aria-hidden="true"></i>
+          <span data-i18n="footer.credit">Designed &amp; built by</span>
+          <a href="mailto:tamas.fulop.eftomi@gmail.com" target="_blank" rel="noopener noreferrer"
+            data-i18n="footer.author">Tamas Fulop</a>
+        </small>
+      </p>
     </div>
   </footer>
 

@@ -6,32 +6,98 @@
     "artist": "groove eftomi"
   },
   "home": "Home",
+  "media": {
+    "openPlayerButton": "Tap or click here to open the player."
+  },
   "about": {
     "title": "About Me",
-    "text01": "I started playing drums in 2015 and continued until 2020. In 2018, we formed <strong>Moonshiners</strong>, a band that mainly played rock and blues covers. Through regular rehearsals, I developed my sense of rhythm and timing and gained valuable experience playing in a band. I started playing bass guitar in 2024, building on the foundation I had developed as a drummer.<br><br>Selections from our band’s repertoire:",
-    "figcaption01": "Hobo Blues Band - Tobacco Road <small>(Cover - rehearsal demo)</small>",
-    "figcaption02": "P.Box - A zöld a bíbor és a fekete <small>(Cover - rehearsal demo)</small>",
-    "text02": "More <a href=\"https://soundcloud.com/moonshinershungary\" target=\"_blank\" title=\"Listen to Moonshiners' demo recordings\">demo recordings</a> from the repertoire of the now-disbanded <strong>Moonshiners</strong> band."
+    "text01": {
+      "beforeBand": "I started playing drums in 2015 and continued until 2020. In 2018, we formed",
+      "bandName": "Moonshiners",
+      "afterBand": ", a band that mainly played rock and blues covers. Through regular rehearsals, I developed my sense of rhythm and timing and gained valuable experience playing in a band. I started playing bass guitar in 2024, building on the foundation I had developed as a drummer.",
+      "repertoireIntro": "Selections from our band’s repertoire:"
+    },
+    "figcaption01": {
+      "title": "Hobo Blues Band - Tobacco Road",
+      "meta": "(Cover - rehearsal demo)"
+    },
+    "figcaption02": {
+      "title": "P.Box - A zöld a bíbor és a fekete",
+      "meta": "(Cover - rehearsal demo)"
+    },
+    "text02": {
+      "prefix": "More",
+      "link": "demo recordings",
+      "beforeBand": " from the repertoire of the now-disbanded",
+      "bandName": "Moonshiners",
+      "suffix": " band.",
+      "tooltip": "Listen to Moonshiners' demo recordings"
+    }
   },
   "portfolio": {
     "title": "Music Portfolio",
-    "text": "I started learning bass guitar on my own, and I've been working on improving my playing ever since. I'm especially drawn to groovy, danceable songs where the bass plays an important role in driving the rhythm. I enjoy learning songs with interesting bass lines that fit naturally into the music and are fun to play.<br><br>Through my portfolio, I want to show the kind of music I enjoy playing and how I'm developing as a bassist. In the long run, my goal is to play bass in a band with a similar musical style.",
-    "figcaption01": "Queen - Crazy Little Thing Called Love <small>(Bass Cover by eftomi)</small>",
+    "text": {
+      "paragraph01": "I started learning bass guitar on my own, and I've been working on improving my playing ever since. I'm especially drawn to groovy, danceable songs where the bass plays an important role in driving the rhythm. I enjoy learning songs with interesting bass lines that fit naturally into the music and are fun to play.",
+      "paragraph02": "Through my portfolio, I want to show the kind of music I enjoy playing and how I'm developing as a bassist. In the long run, my goal is to play bass in a band with a similar musical style."
+    },
+    "figcaption01": {
+      "title": "Queen - Crazy Little Thing Called Love",
+      "meta": "(Bass Cover by eftomi)"
+    },
     "description01": "To me, this song captures the lighthearted spirit and energy of rock and roll. I love the playful bass line and the way the rhythm keeps the music moving. It's a joy to play because it requires both precision and a relaxed feel.",
-    "figcaption02": "James Brown - I Got You (I Feel Good) <small>(Bass Cover by eftomi)</small>",
+    "figcaption02": {
+      "title": "James Brown - I Got You (I Feel Good)",
+      "meta": "(Bass Cover by eftomi)"
+    },
     "description02": "What I love most about this song is its funky pulse and the rhythmic role of the bass. I enjoy how seemingly simple patterns come together to create a great groove. When playing it, I focus on keeping the rhythm tight while bringing out the energy that makes this song so special.",
-    "figcaption03": "Chuck Berry - Johnny B. Goode <small>(Bass Cover by eftomi)</small>",
+    "figcaption03": {
+      "title": "Chuck Berry - Johnny B. Goode",
+      "meta": "(Bass Cover by eftomi)"
+    },
     "description03": "This is pure, energetic rock and roll that's simply fun to play. The constantly moving bass line and driving tempo keep me fully engaged throughout the song. What I enjoy most is its infectious energy and the sheer joy of playing it."
   },
   "contact": {
     "title": "Contact",
-    "text": "On my <a href=\"https://www.instagram.com/groove.eftomi/\" target=\"_blank\" title=\"Visit my Instagram profile\"><strong>Instagram</strong></a> profile you can find moments related to music-making and bass guitar playing.<br>You can also listen to my <a href=\"https://drive.google.com/drive/folders/19AangPBHKoTR8I_yp-X-43rn-xVZgSzs?usp=sharing\" target=\"_blank\" title=\"Listen to my bass grooves\"><strong>bass grooves</strong></a>.<br><br>Email: <a href=\"mailto:groove.eftomi@gmail.com\" target=\"_blank\" title=\"groove.eftomi@gmail.com\">groove (dot) eftomi (at) gmail (dot) com</a><br>Phone: <a href=\"tel:+36302512561\" target=\"_blank\" title=\"+36 30 251 2561\">+36 30 251 twentyfive sixtyone</a>",
-    "instagram": "<a href=\"https://www.instagram.com/groove.eftomi/\" target=\"_blank\" title=\"Visit my Instagram profile\"><i class=\"fab fa-2x fa-instagram trans\"></i></a>",
-    "facebook": "<a href=\"https://www.facebook.com/profile.php?id=61595877148279/\" target=\"_blank\" title=\"Visit my Facebook page\"><i class=\"fab fa-2x fa-facebook-f trans\"></i></a>",
-    "storage": "<a href=\"https://drive.google.com/drive/folders/19AangPBHKoTR8I_yp-X-43rn-xVZgSzs?usp=sharing\" target=\"_blank\" title=\"Listen to my bass grooves\"><i class=\"fas fa-2x fa-guitar trans\"></i></a>",
-    "youtube": "<a href=\"https://www.youtube.com/@groove.eftomi\" target=\"_blank\" title=\"Visit my YouTube channel\"><i class=\"fab fa-2x fa-youtube trans\"></i></a>",
-    "email": "<a href=\"mailto:groove.eftomi@gmail.com\" target=\"_blank\" title=\"Send me an email at: groove.eftomi@gmail.com\"><i class=\"fas fa-2x fa-envelope trans\"></i></a>",
-    "mobile": "<a href=\"tel:+36302512561\" target=\"_blank\" title=\"Call me at: +36 30 251 2561\"><i class=\"fas fa-2x fa-phone trans\"></i></a>"
+    "text": {
+      "instagram": {
+        "prefix": "On my",
+        "link": "Instagram",
+        "suffix": " profile you can find moments related to music-making and bass guitar playing."
+      },
+      "grooves": {
+        "prefix": "You can also listen to my",
+        "link": "bass grooves",
+        "suffix": "."
+      },
+      "email": {
+        "label": "Email:",
+        "link": "groove (dot) eftomi (at) gmail (dot) com"
+      },
+      "phone": {
+        "label": "Phone:",
+        "link": "+36 30 251 twentyfive sixtyone"
+      }
+    },
+    "label": {
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "storage": "Bass grooves",
+      "youtube": "YouTube",
+      "email": "Email",
+      "mobile": "Phone"
+    },
+    "tooltip": {
+      "instagram": "Visit my Instagram profile",
+      "facebook": "Visit my Facebook page",
+      "storage": "Listen to my bass grooves",
+      "youtube": "Visit my YouTube channel",
+      "email": "Send me an email: groove.eftomi@gmail.com",
+      "mobile": "Call me: +36 30 251 2561"
+    }
   },
-  "footer": "<small>©2026<i class=\"far fa-eye\"></i>Designed & built by <a href=\"mailto:tamas.fulop.eftomi@gmail.com\" target=\"_blank\" title=\"Send me an email at: tamas.fulop.eftomi@gmail.com\">Tamas Fulop</a></small>"
+  "footer": {
+    "copyright": "©2026",
+    "credit": "Designed & built by",
+    "author": "Tamas Fulop"
+  }
 }

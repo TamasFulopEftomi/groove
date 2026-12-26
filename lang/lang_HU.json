@@ -6,32 +6,98 @@
     "artist": "groove eftomi"
   },
   "home": "Nyitólap",
+  "media": {
+    "openPlayerButton": "Koppints vagy kattints ide a lejátszó megnyitásához."
+  },
   "about": {
     "title": "Magamról",
-    "text01": "2015-ben kezdtem el dobolni, és 2020-ig játszottam a hangszeren. 2018-ban megalapítottuk a <strong>Moonshiners</strong> zenekart, amelyben főként rock- és bluesfeldolgozásokat játszottunk. A rendszeres próbák során sokat fejlődött a ritmus- és tempóérzékem, és értékes zenekari tapasztalatokat szereztem. 2024-ben kezdtem el basszusgitározni, amihez jó alapot adott a dobolás.<br><br>Részletek a zenekarunk repertoárjából:",
-    "figcaption01": "Hobo Blues Band - Tobacco Road <small>(Cover - próbatermi demó)</small>",
-    "figcaption02": "P.Box - A zöld a bíbor és a fekete <small>(Cover - próbatermi demó)</small>",
-    "text02": "További <a href=\"https://soundcloud.com/moonshinershungary\" target=\"_blank\" title=\"Hallgasd meg a Moonshiners zenekar demófelvételeit\">demófelvételek</a> a feloszlott <strong>Moonshiners</strong> zenekar repertoárjából."
+    "text01": {
+      "beforeBand": "2015-ben kezdtem el dobolni, és 2020-ig játszottam a hangszeren. 2018-ban megalapítottuk a",
+      "bandName": "Moonshiners",
+      "afterBand": "zenekart, amelyben főként rock- és bluesfeldolgozásokat játszottunk. A rendszeres próbák során sokat fejlődött a ritmus- és tempóérzékem, és értékes zenekari tapasztalatokat szereztem. 2024-ben kezdtem el basszusgitározni, amihez jó alapot adott a dobolás.",
+      "repertoireIntro": "Részletek a zenekarunk repertoárjából:"
+    },
+    "figcaption01": {
+      "title": "Hobo Blues Band - Tobacco Road",
+      "meta": "(Cover - próbatermi demó)"
+    },
+    "figcaption02": {
+      "title": "P.Box - A zöld a bíbor és a fekete",
+      "meta": "(Cover - próbatermi demó)"
+    },
+    "text02": {
+      "prefix": "További",
+      "link": "demófelvételek",
+      "beforeBand": " a feloszlott",
+      "bandName": "Moonshiners",
+      "suffix": " zenekar repertoárjából.",
+      "tooltip": "Hallgasd meg a Moonshiners zenekar demófelvételeit"
+    }
   },
-"portfolio": {
+  "portfolio": {
     "title": "Zenei portfólió",
-    "text": "Autodidakta módon kezdtem el basszusgitározni, és azóta is folyamatosan fejlesztem a játékomat. Leginkább a groove-os, táncolható dalok állnak közel hozzám, amelyekben a basszus fontos szerepet játszik a zene lüktetésében. Olyan számokat tanulok meg szívesen, amelyeknek érdekes a basszusmenete, jól illeszkedik a zenéhez, és öröm játszani őket.<br><br>A portfóliómban szeretném megmutatni, hogy milyen zenéket játszom szívesen, és hogyan fejlődik a basszusgitár-játékom. Hosszabb távon pedig célom, hogy egy hasonló zenei világú zenekarban basszusgitározzak.",
-    "figcaption01": "Queen - Crazy Little Thing Called Love <small>(Bass Cover by eftomi)</small>",
+    "text": {
+      "paragraph01": "Autodidakta módon kezdtem el basszusgitározni, és azóta is folyamatosan fejlesztem a játékomat. Leginkább a groove-os, táncolható dalok állnak közel hozzám, amelyekben a basszus fontos szerepet játszik a zene lüktetésében. Olyan számokat tanulok meg szívesen, amelyeknek érdekes a basszusmenete, jól illeszkedik a zenéhez, és öröm játszani őket.",
+      "paragraph02": "A portfóliómban szeretném megmutatni, hogy milyen zenéket játszom szívesen, és hogyan fejlődik a basszusgitár-játékom. Hosszabb távon pedig célom, hogy egy hasonló zenei világú zenekarban basszusgitározzak."
+    },
+    "figcaption01": {
+      "title": "Queen - Crazy Little Thing Called Love",
+      "meta": "(Bass Cover by eftomi)"
+    },
     "description01": "Ez a dal számomra a rock and roll könnyedségét és lendületét képviseli. Szeretem a basszusmenet játékosságát és azt, ahogyan a ritmus végig mozgásban tartja a zenét. Jó érzés játszani, mert egyszerre igényel pontosságot és lazaságot.",
-    "figcaption02": "James Brown - I Got You (I Feel Good) <small>(Bass Cover by eftomi)</small>",
+    "figcaption02": {
+      "title": "James Brown - I Got You (I Feel Good)",
+      "meta": "(Bass Cover by eftomi)"
+    },
     "description02": "Ebben a dalban leginkább a funkos lüktetés és a basszus ritmikai szerepe fog meg. Szeretem, ahogyan az egyszerűnek tűnő motívumokból összeáll a groove. Játék közben különösen fontos számomra a feszes ritmus és az az energia, amit a dal közvetít.",
-    "figcaption03": "Chuck Berry - Johnny B. Goode <small>(Bass Cover by eftomi)</small>",
+    "figcaption03": {
+      "title": "Chuck Berry - Johnny B. Goode",
+      "meta": "(Bass Cover by eftomi)"
+    },
     "description03": "Igazi, lendületes rock and roll, amit egyszerűen jó játszani. A folyamatosan mozgó basszusmenet és a tempó végig ébren tartja a figyelmet. Számomra ennek a dalnak a felszabadult energiája és a játék öröme a legvonzóbb."
   },
-"contact": {
+  "contact": {
     "title": "Kapcsolat",
-    "text": "Az <a href=\"https://www.instagram.com/groove.eftomi/\" target=\"_blank\" title=\"Látogass el az Instagram-profilomra\"><strong>Instagram</strong></a>-profilomon zenéléshez és basszusgitározáshoz kapcsolódó pillanatokat találsz.<br>A basszus <a href=\"https://drive.google.com/drive/folders/19AangPBHKoTR8I_yp-X-43rn-xVZgSzs?usp=sharing/\" target=\"_blank\" title=\"Hallgasd meg a basszus groove-jaimat\"><strong>groove-jaimat</strong></a> is meghallgathatod.<br><br>Email: <a href=\"mailto:groove.eftomi@gmail.com\" target=\"_blank\" title=\"groove.eftomi@gmail.com\">groove (pont) eftomi (kukac) gmail (pont) com</a><br>Telefon: <a href=\"tel:+36302512561\" target=\"_blank\" title=\"+36 30 251 2561\">+36 30 251 huszonöt hatvanegy</a>",
-    "instagram": "<a href=\"https://www.instagram.com/groove.eftomi/\" target=\"_blank\" title=\"Látogass el az Instagram-profilomra\"><i class=\"fab fa-2x fa-instagram trans\"></i></a>",
-    "facebook": "<a href=\"https://www.facebook.com/profile.php?id=61595877148279/\" target=\"_blank\" title=\"Látogass el a Facebook oldalamra\"><i class=\"fab fa-2x fa-facebook-f trans\"></i></a>",
-    "storage": "<a href=\"https://drive.google.com/drive/folders/19AangPBHKoTR8I_yp-X-43rn-xVZgSzs?usp=sharing\" target=\"_blank\" title=\"Hallgasd meg a basszus groove-jaimat\"><i class=\"fas fa-2x fa-guitar trans\"></i></a>",
-    "youtube": "<a href=\"https://www.youtube.com/@groove.eftomi\" target=\"_blank\" title=\"Látogass el a YouTube csatornámra\"><i class=\"fab fa-2x fa-youtube trans\"></i></a>",
-    "email": "<a href=\"mailto:groove.eftomi@gmail.com\" target=\"_blank\" title=\"Küldj emailt: groove.eftomi@gmail.com\"><i class=\"fas fa-2x fa-envelope trans\"></i></a>",
-    "mobile": "<a href=\"tel:+36302512561\" target=\"_blank\" title=\"Hívj fel: +36 30 251 2561\"><i class=\"fas fa-2x fa-phone trans\"></i></a>"
+    "text": {
+      "instagram": {
+        "prefix": "Az",
+        "link": "Instagram",
+        "suffix": "-profilomon zenéléshez és basszusgitározáshoz kapcsolódó pillanatokat találsz."
+      },
+      "grooves": {
+        "prefix": "A basszus",
+        "link": "groove-jaimat",
+        "suffix": " is meghallgathatod."
+      },
+      "email": {
+        "label": "Email:",
+        "link": "groove (pont) eftomi (kukac) gmail (pont) com"
+      },
+      "phone": {
+        "label": "Telefon:",
+        "link": "+36 30 251 huszonöt hatvanegy"
+      }
+    },
+    "label": {
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "storage": "Basszus groove-ok",
+      "youtube": "YouTube",
+      "email": "Email",
+      "mobile": "Telefon"
+    },
+    "tooltip": {
+      "instagram": "Látogass el az Instagram-profilomra",
+      "facebook": "Látogass el a Facebook-oldalamra",
+      "storage": "Hallgasd meg a basszus groove-jaimat",
+      "youtube": "Látogass el a YouTube-csatornámra",
+      "email": "Küldj emailt: groove.eftomi@gmail.com",
+      "mobile": "Hívj fel: +36 30 251 2561"
+    }
   },
-"footer": "<small>©2026<i class=\"far fa-eye\"></i>Tervezte és készítette: <a href=\"mailto:tamas.fulop.eftomi@gmail.com\" target=\"_blank\" title=\"Küldj emailt: tamas.fulop.eftomi@gmail.com\">Fülöp Tamás</a></small>"
+  "footer": {
+    "copyright": "©2026",
+    "credit": "Tervezte és készítette:",
+    "author": "Fülöp Tamás"
+  }
 }
