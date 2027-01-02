@@ -90,6 +90,18 @@ button {
   border: none;
 }
 
+.language-switcher {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.language-switcher button {
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+}
+
 button:focus-visible {
   outline: 5px solid #a2b8da;
   outline-offset: 5px;

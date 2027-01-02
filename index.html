@@ -30,9 +30,10 @@
       </button>
       <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
         <div class="navbar-nav" id="nav_link_background">
-          <div class="nav-link">
-            <button id="lang_HU" aria-label="Hungarian"><img src="assets/HU_flag.png" alt="HU Flag"></button>
-            <button id="lang_EN" aria-label="English"><img src="assets/UK_flag.png" alt="UK Flag"></button>
+          <div class="nav-link language-switcher" aria-label="Language selection">
+            <button id="lang_HU" aria-label="Magyar" title="Magyar"><img src="assets/HU_flag.webp" alt="Magyar"></button>
+            <button id="lang_DE" aria-label="Deutsch" title="Deutsch"><img src="assets/DE_flag.webp" alt="Deutsch"></button>
+            <button id="lang_EN" aria-label="English" title="English"><img src="assets/UK_flag.webp" alt="English"></button>
           </div>
           <a class="nav-link" href="#" data-i18n="home">Home</a>
           <a class="nav-link" href="#about" data-i18n="about.title">About Me</a>
@@ -232,13 +233,13 @@
             <span data-i18n="contact.text.instagram.prefix">On my</span>
             <a href="https://www.instagram.com/groove.eftomi/" target="_blank" rel="noopener noreferrer"
               data-i18n-title="contact.tooltip.instagram">
-              <strong data-i18n="contact.text.instagram.link">Instagram</strong>
-            </a><span data-i18n="contact.text.instagram.suffix"> profile you can find moments related to music-making and bass guitar playing.</span><br>
+              <strong data-i18n="contact.text.instagram.link">Instagram</strong><!-- prevent whitespace
+            --></a><span data-i18n="contact.text.instagram.suffix"> profile you can find moments related to music-making and bass guitar playing.</span><br>
             <span data-i18n="contact.text.grooves.prefix">You can also listen to my</span>
             <a href="https://drive.google.com/drive/folders/19AangPBHKoTR8I_yp-X-43rn-xVZgSzs?usp=sharing" target="_blank" rel="noopener noreferrer"
               data-i18n-title="contact.tooltip.storage">
-              <strong data-i18n="contact.text.grooves.link">bass grooves</strong>
-            </a><span data-i18n="contact.text.grooves.suffix">.</span><br><br>
+              <strong data-i18n="contact.text.grooves.link">bass grooves</strong><!-- prevent whitespace
+            --></a><span data-i18n="contact.text.grooves.suffix">.</span><br><br>
             <span data-i18n="contact.text.email.label">Email:</span>
             <a href="mailto:groove.eftomi@gmail.com" target="_blank" rel="noopener noreferrer"
               data-i18n="contact.text.email.link" data-i18n-title="contact.tooltip.email">groove (dot) eftomi (at) gmail (dot) com</a><br>

@@ -1,0 +1,103 @@
+{
+  "title": "Tamas Fülöp Bassist",
+  "hero": {
+    "name": "Tamas Fülöp",
+    "role": "groovige, tanzbare Bass-Cover",
+    "artist": "groove eftomi"
+  },
+  "home": "Startseite",
+  "media": {
+    "openPlayerButton": "Tippe oder klicke hier, um den Player zu öffnen."
+  },
+  "about": {
+    "title": "Über mich",
+    "text01": {
+      "beforeBand": "2015 begann ich Schlagzeug zu spielen und spielte bis 2020. 2018 gründeten wir die",
+      "bandName": "Moonshiners",
+      "afterBand": ", eine Band, in der wir hauptsächlich Rock- und Blues-Cover spielten. Durch regelmäßige Proben entwickelte ich mein Rhythmus- und Tempogefühl weiter und sammelte wertvolle Erfahrungen als Bandmusiker. 2024 begann ich, Bassgitarre zu spielen, wofür mir das Schlagzeugspielen eine gute Grundlage gab.",
+      "repertoireIntro": "Auszüge aus dem Repertoire unserer Band:"
+    },
+    "figcaption01": {
+      "title": "Hobo Blues Band - Tobacco Road",
+      "meta": "(Cover - Proberaum-Demo)"
+    },
+    "figcaption02": {
+      "title": "P.Box - A zöld a bíbor és a fekete",
+      "meta": "(Cover - Proberaum-Demo)"
+    },
+    "text02": {
+      "prefix": "Weitere",
+      "link": "Demoaufnahmen",
+      "beforeBand": " aus dem Repertoire der aufgelösten Band",
+      "bandName": "Moonshiners",
+      "suffix": ".",
+      "tooltip": "Die Demoaufnahmen der Band Moonshiners anhören"
+    }
+  },
+  "portfolio": {
+    "title": "Musikportfolio",
+    "text": {
+      "paragraph01": "Ich begann autodidaktisch, Bassgitarre zu spielen, und entwickle mein Spiel seitdem kontinuierlich weiter. Besonders nahe stehen mir groovige, tanzbare Lieder, in denen der Bass eine wichtige Rolle für den Puls der Musik spielt. Ich lerne gerne Stücke, die interessante Basslinien haben, gut zur Musik passen und Freude beim Spielen machen.",
+      "paragraph02": "In meinem Portfolio möchte ich zeigen, welche Musik ich gerne spiele und wie ich mein Bassspiel weiterentwickle. Langfristig ist es mein Ziel, in einer Band mit einer ähnlichen musikalischen Ausrichtung Bass zu spielen."
+    },
+    "figcaption01": {
+      "title": "Queen - Crazy Little Thing Called Love",
+      "meta": "(Bass Cover by eftomi)"
+    },
+    "description01": "Für mich verkörpert dieses Lied die Leichtigkeit und Energie des Rock and Roll. Ich mag die verspielte Basslinie und die Art, wie der Rhythmus die Musik ständig in Bewegung hält. Es macht Freude, das Stück zu spielen, weil es zugleich Präzision und Lockerheit erfordert.",
+    "figcaption02": {
+      "title": "James Brown - I Got You (I Feel Good)",
+      "meta": "(Bass Cover by eftomi)"
+    },
+    "description02": "An diesem Lied faszinieren mich vor allem der funkige Puls und die rhythmische Rolle des Basses. Ich mag, wie aus scheinbar einfachen Motiven ein Groove entsteht. Beim Spielen sind mir ein präziser Rhythmus und die Energie, die das Lied vermittelt, besonders wichtig.",
+    "figcaption03": {
+      "title": "Chuck Berry - Johnny B. Goode",
+      "meta": "(Bass Cover by eftomi)"
+    },
+    "description03": "Ein echter, energiegeladener Rock-and-Roll-Song, den man einfach gerne spielt. Die ständig bewegte Basslinie und das Tempo halten die Aufmerksamkeit durchgehend wach. Am reizvollsten sind für mich die ungezügelte Energie dieses Liedes und die Freude am Spielen."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "text": {
+      "instagram": {
+        "prefix": "Auf meinem",
+        "link": "Instagram",
+        "suffix": "-Profil findest du Momente rund ums Musikmachen und Bassspielen."
+      },
+      "grooves": {
+        "prefix": "Du kannst dir auch meine",
+        "link": "Bass-Grooves",
+        "suffix": " anhören."
+      },
+      "email": {
+        "label": "E-Mail:",
+        "link": "groove (Punkt) eftomi (At) gmail (Punkt) com"
+      },
+      "phone": {
+        "label": "Telefon:",
+        "link": "+36 30 251 fünfundzwanzig einundsechzig"
+      }
+    },
+    "label": {
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "storage": "Bass-Grooves",
+      "youtube": "YouTube",
+      "email": "E-Mail",
+      "mobile": "Telefon"
+    },
+    "tooltip": {
+      "instagram": "Mein Instagram-Profil besuchen",
+      "facebook": "Meine Facebook-Seite besuchen",
+      "storage": "Meine Bass-Grooves anhören",
+      "youtube": "Meinen YouTube-Kanal besuchen",
+      "email": "E-Mail senden: groove.eftomi@gmail.com",
+      "mobile": "Mich anrufen: +36 30 251 2561"
+    }
+  },
+  "footer": {
+    "copyright": "©2026",
+    "credit": "Entworfen und erstellt von:",
+    "author": "Fülöp Tamás"
+  }
+}

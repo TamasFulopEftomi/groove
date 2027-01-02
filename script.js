@@ -63,6 +63,7 @@ document.querySelectorAll('.drive_player_placeholder').forEach(button => {
 
 document.getElementById('lang_EN').addEventListener('click', () => loadLang('en'));
 document.getElementById('lang_HU').addEventListener('click', () => loadLang('hu'));
+document.getElementById('lang_DE').addEventListener('click', () => loadLang('de'));
 
 loadLang(currentLang);
 
